@@ -1,0 +1,7 @@
+CHRISTMAS GAME WORLD
+
+O site inclui dois jogos: Christmas Memory e Christmas Mystery.
+Cada jogo tem três níveis (fácil, médio e difícil), cronómetro, pontuação e ranking local dos 10 melhores resultados.
+
+Para abrir: extrai o ZIP e abre index.html num navegador atualizado.
+O ranking e o recorde ficam guardados no navegador/dispositivo onde jogas; não são partilhados entre dispositivos.

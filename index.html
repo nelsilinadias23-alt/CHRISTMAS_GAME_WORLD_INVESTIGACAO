@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a2b">
+  <title>CHRISTMAS GAME WORLD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" id="brandHome"><span>❄</span> CHRISTMAS <b>GAME WORLD</b></a>
+    <div class="top-actions">
+      <span class="score-pill">⭐ Recorde: <b id="bestScore">0</b></span>
+      <button class="sound-btn" id="rankingBtn">🏆 Ranking</button>
+      <button class="sound-btn" id="soundToggle" aria-label="Ativar ou desativar som">🔊 Som</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="homeScreen" class="screen active">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">❄ EDIÇÃO ESPECIAL DE NATAL 2026 ❄</p>
+          <h1>ENTRA NO<br><span>MUNDO MÁGICO</span></h1>
+          <p class="hero-text">Dois desafios especiais. Testa a tua memória e resolve um mistério de Natal.</p>
+          <button class="primary-btn" id="exploreBtn">EXPLORAR JOGOS <span>→</span></button>
+        </div>
+        <div class="hero-art" aria-label="Ilustração natalícia">
+          <div class="moon"></div><div class="tree tree-one">🎄</div><div class="tree tree-two">🎄</div>
+          <div class="gift gift-one">🎁</div><div class="gift gift-two">🎁</div>
+          <div class="sleigh">🛷</div><div class="hero-star">✦</div>
+        </div>
+      </div>
+      <div class="section-heading">
+        <div><p class="eyebrow">ESCOLHE O TEU DESAFIO</p><h2>OS MINI-JOGOS</h2></div>
+        <span class="games-count">02 EXPERIÊNCIAS</span>
+      </div>
+      <div class="game-grid game-grid-two">
+        <article class="game-card card-green"><div class="card-icon">🧠</div><span class="card-number">DESAFIO DE MEMÓRIA</span><h3>Christmas Memory</h3><p>Encontra todos os pares de símbolos natalícios no menor número de tentativas.</p><button data-game="memory">JOGAR AGORA ↗</button></article>
+        <article class="game-card card-purple"><div class="card-icon">🔎</div><span class="card-number">MISTÉRIO E INVESTIGAÇÃO</span><h3>Christmas Mystery</h3><p>Analisa as pistas, interroga os suspeitos e descobre quem escondeu o Cristal de Natal.</p><button data-game="mystery">JOGAR AGORA ↗</button></article>
+      </div>
+      <footer>CHRISTMAS GAME WORLD <span>•</span> FEITO PARA DESAFIAR A TUA IMAGINAÇÃO</footer>
+    </section>
+
+    <section id="gameScreen" class="screen">
+      <div class="game-top">
+        <button class="back-btn" id="backBtn">← MENU PRINCIPAL</button>
+        <div><span class="eyebrow">CHRISTMAS GAME WORLD</span><h2 id="gameTitle">JOGO</h2></div>
+        <div class="game-stat">PONTOS <b id="gameScore">0</b><span class="timer-stat">⏱ <b id="gameTimer">00:00</b></span></div>
+      </div>
+      <p class="game-instructions" id="gameInstructions"></p>
+      <div id="gameArea" class="game-area"></div>
+      <div class="game-bottom"><span id="gameStatus">Prepara-te para jogar!</span><button class="secondary-btn" id="restartBtn">↻ RECOMEÇAR</button></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
